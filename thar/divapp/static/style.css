@@ -1,0 +1,20 @@
+.container {
+    border: 3px solid red;
+    width: 250px;
+    padding: 10px;
+    background: linear-gradient(gold,orange);
+    text-align: center;
+}
+
+#display {
+    width: 90%;
+    height: 40px;
+}
+
+button {
+    width: 45px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid silver;
+    box-shadow: 2px 2px 3px black;
+}
